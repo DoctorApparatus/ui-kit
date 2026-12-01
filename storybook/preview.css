@@ -1,0 +1,6 @@
+/* Padding and a centred column for atom / molecule stories (dock stories use the full screen). */
+.sb-frame { box-sizing: border-box; height: 100vh; padding: 6vmin; display: flex; flex-direction: column; justify-content: center; gap: 4vmin; }
+.sb-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4vmin; }
+.sb-cell { display: flex; flex-direction: column; align-items: center; gap: 1.6vmin; }
+.sb-caption { font-size: 2.4vmin; opacity: 0.45; font-family: ui-monospace, monospace; }
+.sb-width { width: min(100%, 92vmin); }

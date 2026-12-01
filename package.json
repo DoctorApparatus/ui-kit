@@ -1,0 +1,43 @@
+{
+  "name": "@apparatus/ui-kit",
+  "version": "0.1.0",
+  "description": "Shared UI kit for the Gloaming dock and the desktop shell: atoms, molecules, tokens, theme palettes, custom-element adapter",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./elements": {
+      "types": "./src/elements.d.ts",
+      "default": "./src/elements.js"
+    },
+    "./themes": {
+      "types": "./src/themes/palettes.d.ts",
+      "default": "./src/themes/palettes.js"
+    },
+    "./tokens": {
+      "types": "./src/themes/tokens.d.ts",
+      "default": "./src/themes/tokens.js"
+    },
+    "./fonts.css": "./fonts/fonts.css",
+    "./iife": "./dist/ui-kit.iife.js",
+    "./storybook/*": "./storybook/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "dist",
+    "fonts",
+    "storybook",
+    "stories"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
